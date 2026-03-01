@@ -1,0 +1,2 @@
+com.mhmd.security_starter.autoconfigure.SecurityAutoConfiguration
+com.mhmd.security_starter.config.SecurityConfiguration
