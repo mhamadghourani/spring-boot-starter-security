@@ -9,6 +9,7 @@ import org.springframework.web.bind.annotation.ExceptionHandler;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 import java.nio.file.AccessDeniedException;
+import java.util.HashMap;
 import java.util.Map;
 
 
@@ -36,7 +37,10 @@ public class SecurityExceptionAdvice {
                 .body(error("FORBIDDEN", "access denied"));
     }
 
-    private Map<String, String> error(String code, String msg){
-        return Map.of("error", code, "message", msg);
+    private Map<String, String> error(String code, String msg) {
+        Map<String, String> map = new HashMap<>();
+        map.put("error", code);
+        map.put("message", msg);
+        return map;
     }
 }

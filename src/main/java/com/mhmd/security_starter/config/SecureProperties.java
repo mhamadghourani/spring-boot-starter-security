@@ -6,13 +6,13 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
 public class SecureProperties {
 
     private String secret;
-    private String expiration;
+    private Long expiration;
 
-    public String getExpiration() {
+    public Long getExpiration() {
         return expiration;
     }
 
-    public void setExpiration(String expiration) {
+    public void setExpiration(Long expiration) {
         this.expiration = expiration;
     }
 
